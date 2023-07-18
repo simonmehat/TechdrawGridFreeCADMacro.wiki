@@ -4,7 +4,7 @@ Welcome to the TechdrawGridFreeCADMacro wiki!
 
 This macro allow us to create a arch grid, composed of cosmetic line, on a techdraw view. There is 2 different macro with must use together.
 
-* __Create_origine.py__ allow, in 3D space, to create 3D box element (which is use to place the grid correctly in the 3D view) and a spreadsheet (which containt the coordinates of each line of the grid)
+* __Create_origine.py__ allow, in 3D space, to create 3D box element (which is use to place the grid correctly in the Techdraw view) and a spreadsheet (which containt the coordinates of each line of the grid)
 * __Grid_on_techdraw.py__ use to create a grid on the 3D view
 
 ## Use this macro
