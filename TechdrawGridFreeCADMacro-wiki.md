@@ -14,7 +14,7 @@ This macro allows us to create an arch grid, composed of cosmetic lines, on a te
 2. In 3D space, place the origin box bottom left of your model, behind the marker.
 3. Select and enter in the spreadsheet "Grid" (with double-click), Modify/Add/Remove value
  (column 1 : label of the horizontal line, column 2 : Global position of the horizontal line, column 3 : label of the vertical line, column 4 : Global position of the vertical line). _The label must be an only alphabetical letter or a number under 50._ 
-4. Go on the techdraw workbench, create a sheet, and create a view on the sheet which contains the element that you want to see __AND__ in the original box.
+4. Go on the techdraw workbench, create a sheet,  place your 3D view at the top, and create a view on the sheet which contains the element that you want to see __AND__ in the original box.
 5. Go to the page, select the view, and run __Grid_on_techdraw.py__
 
 ## A video tutorial
