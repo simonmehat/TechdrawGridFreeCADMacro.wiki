@@ -39,4 +39,3 @@ In freecad, you can't draw cosmetic line longer than 10 000 mm. In this case, to
 * Create the grid in 3D : see makecosmeticline3D() function ??
 * Add function to update the grid (after grid coordonate change)
 * Add also Level
-* 
