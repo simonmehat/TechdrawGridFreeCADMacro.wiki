@@ -1,5 +1,4 @@
 
-[Use TechDrawGridMacro.webm](https://github.com/simonmehat/TechdrawGridFreeCADMacro/assets/39770050/30540bc9-31d5-432a-8881-d5d7895db461)
 Welcome to the TechdrawGridFreeCADMacro wiki!
 
 # How to use TechdrawGridFreecadMacro ??
@@ -19,6 +18,8 @@ This macro allows us to create an arch grid, composed of cosmetic lines, on a te
 5. Go to the page, select the view, and run __Grid_on_techdraw.py__
 
 ## A video tutorial
+
+[Use TechDrawGridMacro.webm](https://github.com/simonmehat/TechdrawGridFreeCADMacro/assets/39770050/30540bc9-31d5-432a-8881-d5d7895db461)
 
 -----------------------
 # To know before completing this macro :
