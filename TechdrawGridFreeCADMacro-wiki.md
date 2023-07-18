@@ -23,6 +23,7 @@ This macro allow us to create a arch grid, composed of cosmetic line, on a techd
 ## 10000 line lenght problem :
 
 In freecad, you can't draw cosmetic line longer than 10 000 mm. In this case, to create long line, you must create a succession of lines smaller than 10 000mm. In this macro, a function check if the line is taller than 10 000mm, if it's Trus, the function draw several little lines.  
+
 ------------------------------
 # wish list of FreeCAD Company intergration
 
