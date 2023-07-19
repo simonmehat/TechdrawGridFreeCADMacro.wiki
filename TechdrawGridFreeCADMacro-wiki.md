@@ -28,8 +28,7 @@ This macro allows us to create an arch grid, composed of cosmetic lines, on a te
 In Freecad, you can't draw cosmetic lines longer than 10 000 mm. In this case, to create a long line, you must create a succession of lines smaller than 10 000mm. In this macro, a function check if the line is taller than 10 000mm, if it's Trus, the function draw several little lines.  
 
 ------------------------------
-# Wish list of FreeCAD Company integration
-
+# Improve the Architetural Drawing on FreeCAD
 * Find a way to change the style of the grid line, in particular, to change the space between dot and dash. More resources on : 
     * https://github.com/FreeCAD/FreeCAD/issues/9230
     * https://forum.freecad.org/viewtopic.php?p=674462&hilit=Dot+dash+line+style#p674462
