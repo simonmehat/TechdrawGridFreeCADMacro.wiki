@@ -1,7 +1,7 @@
 
 Welcome to the TechdrawGridFreeCADMacro wiki!
 
-# How to use TechdrawGridFreecadMacro ??
+# How to use TechdrawGridFreecadMacro ?
 
 This macro allows us to create an arch grid, composed of cosmetic lines, on a techdraw view. There is 2 different macro with must use together.
 
