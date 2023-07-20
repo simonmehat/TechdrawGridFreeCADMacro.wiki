@@ -43,3 +43,4 @@ In Freecad, you can't draw cosmetic lines longer than 10 000 mm. In this case, t
 * Create the grid in 3D : see makecosmeticline3D() function ??
 * Add function to update the grid (after grid coordinate change)
 * Add also Level
+* allow to add grid even if element (like dimension or hacth) is already create
