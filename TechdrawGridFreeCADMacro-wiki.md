@@ -34,7 +34,8 @@ In Freecad, you can't draw cosmetic lines longer than 10 000 mm. In this case, t
     * https://forum.freecad.org/viewtopic.php?p=674462&hilit=Dot+dash+line+style#p674462
     * https://forum.freecad.org/viewtopic.php?p=517751&hilit=line+dash+dot+style#p517751
     * https://forum.freecad.org/viewtopic.php?p=675972#p675972
-* Find a way to add hatch on techdraw view, not only on the face but also between a list of point
+* Find a way to add hatch on techdraw view, not only on the face but also between a list of point. More ressources on : 
+    * https://wiki.freecad.org/TechDraw_GeometricHatch
 * Resolve the problem that sometimes, the element on tech draw view has no face 
 ------------------
 # Improvment of this macro
