@@ -3,7 +3,7 @@ Welcome to the TechdrawGridFreeCADMacro wiki!
 
 # How to use TechdrawGridFreecadMacro ?
 
-This macro allows us to create an arch grid, composed of cosmetic lines, on a techdraw view. There is 2 different macro with must use together.
+This macro allows us to create an arch grid, composed of cosmetic lines, on a techdraw view. There are 2 different macro with must use together.
 
 * __Create_origine.py__ allows, in 3D space, to create 3D box element (which is used to place the grid correctly in the Techdraw view) and a spreadsheet (which contains the coordinates of each line of the grid)
 * __Grid_on_techdraw.py__ use to create a grid on the 3D view
@@ -19,29 +19,30 @@ This macro allows us to create an arch grid, composed of cosmetic lines, on a te
 
 ## A video tutorial
 
-A video tutorial is aviable :
+A video tutorial is available :
 [Use TechDrawGridMacro.webm](https://github.com/simonmehat/TechdrawGridFreeCADMacro/blob/main/Grid%20macro%20tutorial.webm)
 
 -----------------------
 # To know before completing this macro :
 ## 10000 line length problem :
 
-In Freecad, you can't draw cosmetic lines longer than 10 000 mm. In this case, to create a long line, you must create a succession of lines smaller than 10 000mm. In this macro, a function check if the line is taller than 10 000mm, if it's Trus, the function draw several little lines.  
+In Freecad, you can't draw cosmetic lines longer than 10 000 mm. In this case, to create a long line, you must create a succession of lines smaller than 10 000 mm. In this macro, a function checks if the line is taller than 10 000 mm, if it's True, the function draws several little lines.  
 
 ------------------------------
-# Improve the Architetural Drawing on FreeCAD
+# Improve the Architectural Drawing on FreeCAD
 * Find a way to change the style of the grid line, in particular, to change the space between dot and dash. More resources on : 
     * https://github.com/FreeCAD/FreeCAD/issues/9230
     * https://forum.freecad.org/viewtopic.php?p=674462&hilit=Dot+dash+line+style#p674462
     * https://forum.freecad.org/viewtopic.php?p=517751&hilit=line+dash+dot+style#p517751
     * https://forum.freecad.org/viewtopic.php?p=675972#p675972
-* Find a way to add hatch on techdraw view, not only on the face but also between a list of point. More ressources on : 
+* Find a way to add a hatch on the techdraw view, not only on the face but also between a list of points. More resources on : 
     * https://wiki.freecad.org/TechDraw_GeometricHatch
 * Resolve the problem that sometimes, the element on tech draw view has no face 
 ------------------
-# Improvment of this macro
+# Improvement of this macro
 * Classe Dimension in a folder in Treeview
 * Create the grid in 3D : see makecosmeticline3D() function ??
 * Add function to update the grid (after grid coordinate change)
 * Add also Level
-* allow to add grid even if element (like dimension or hacth) is already create
+* allow to add grid even if element (like dimension or hatch) is already create
+
